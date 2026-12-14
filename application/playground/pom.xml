@@ -52,6 +52,13 @@
             <scope>test</scope>
           </scopes>
         </configuration>
+        <executions>
+          <!-- resolve at package, ahead of the export, so the exported jar carries the resolved run bundles -->
+          <execution>
+            <id>resolve-test</id>
+            <phase>package</phase>
+          </execution>
+        </executions>
       </plugin>
       <plugin>
         <groupId>biz.aQute.bnd</groupId>

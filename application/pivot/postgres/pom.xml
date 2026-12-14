@@ -94,6 +94,30 @@
     <plugins>
       <plugin>
         <groupId>biz.aQute.bnd</groupId>
+        <artifactId>bnd-resolver-maven-plugin</artifactId>
+        <version>${bnd.version}</version>
+        <configuration>
+          <failOnChanges>false</failOnChanges>
+          <bndruns>
+            <bndrun>daanse.pivot.${pivot.db}.bndrun</bndrun>
+          </bndruns>
+          <includeDependencyManagement>true</includeDependencyManagement>
+          <reportOptional>false</reportOptional>
+          <scopes>
+            <scope>compile</scope>
+            <scope>runtime</scope>
+          </scopes>
+        </configuration>
+        <executions>
+          <!-- resolve at package, ahead of the export, so the exported jar carries the resolved run bundles -->
+          <execution>
+            <id>resolve-test</id>
+            <phase>package</phase>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>biz.aQute.bnd</groupId>
         <artifactId>bnd-export-maven-plugin</artifactId>
         <version>${bnd.version}</version>
         <configuration>
@@ -116,23 +140,6 @@
             </goals>
           </execution>
         </executions>
-      </plugin>
-      <plugin>
-        <groupId>biz.aQute.bnd</groupId>
-        <artifactId>bnd-resolver-maven-plugin</artifactId>
-        <version>${bnd.version}</version>
-        <configuration>
-          <failOnChanges>false</failOnChanges>
-          <bndruns>
-            <bndrun>daanse.pivot.${pivot.db}.bndrun</bndrun>
-          </bndruns>
-          <includeDependencyManagement>true</includeDependencyManagement>
-          <reportOptional>false</reportOptional>
-          <scopes>
-            <scope>compile</scope>
-            <scope>runtime</scope>
-          </scopes>
-        </configuration>
       </plugin>
       <plugin>
         <groupId>biz.aQute.bnd</groupId>
