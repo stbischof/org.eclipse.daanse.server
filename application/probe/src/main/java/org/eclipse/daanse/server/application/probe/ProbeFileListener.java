@@ -262,7 +262,9 @@ public class ProbeFileListener implements FileSystemWatcherListener {
         // The DataSource keeps the owning connection and hands out duplicates,
         // which makes one in-memory database reachable from importer and pool alike.
         props.put(DATASOURCE_PROPERTY_DATABASENAME, ":memory:");
-        props.put(DATASOURCE_PROPERTY_SETTINGS, new String[] { "threads=4" });
+        // DuckDB starts its worker and I/O threads per database, the I/O threads 64 by default; a demo folder
+        // holds a few rows, and a hundred folders must not cost thousands of threads
+        props.put(DATASOURCE_PROPERTY_SETTINGS, new String[] { "threads=2", "async_threads=1" });
         props.put(KEY_FILE_CONTEXT_MATCHER, matcherKey);
         config.update(props);
 
