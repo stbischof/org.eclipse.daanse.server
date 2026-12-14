@@ -80,8 +80,8 @@
 	ch.qos.logback.classic;version='[1.5.6,1.5.7)',\
 	com.fasterxml.woodstox.woodstox-core;version='[7.1.1,7.1.2)',\
 	com.github.ben-manes.caffeine;version='[3.1.2,3.1.3)',\
-	com.h2database;version='[2.3.230,2.3.231)',\
-	com.mysql.cj;version='[9.0.0,9.0.1)',\
+	com.h2database;version='[2.5.252,2.5.253)',\
+	com.mysql.cj;version='[9.7.0,9.7.1)',\
 	com.zaxxer.HikariCP;version='[7.1.0,7.1.1)',\
 	net.sf.jsqlparser;version='[5.4.162,5.4.163)',\
 	org.apache.aries.spifly.dynamic.bundle;version='[1.3.7,1.3.8)',\
@@ -94,7 +94,8 @@
 	org.apache.felix.metatype;version='[1.2.4,1.2.5)',\
 	org.apache.felix.scr;version='[2.2.10,2.2.11)',\
 	org.apache.felix.webconsole;version='[5.0.12,5.0.13)',\
-	org.duckdb.duckdb_jdbc;version='[1.5.5,1.5.6)',\
+	org.duckdb.duckdb_jdbc;version='[2.0.0,2.0.1)',\
+	org.eclipse.daanse.cwm.model.cwm.analysis.businessnomenclature;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.cwm.model.cwm.foundation.businessinformation;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.cwm.model.cwm.foundation.datatypes;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.cwm.model.cwm.foundation.keysindexes;version='[0.0.1,0.0.2)',\
@@ -124,14 +125,20 @@
 	org.eclipse.daanse.mdx.parser.ccc;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.api;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.common;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.olap.findings;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.format;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.function;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.olap.knowledge;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.olap.metadata;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.olap.provider.api;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.olap.runtime;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.spi;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.util.format;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.xmla.connector;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.xmla.connector.multidimensional;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.xmla.connector.relational;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.olap.xmla.connector.relational.oledb;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.rolap.connector.mapping;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.rolap.core;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.rolap.mapping.model;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.server.application.playground;version='[0.0.1,0.0.2)',\
@@ -168,6 +175,7 @@
 	org.eclipse.daanse.xmla.model.msxmla;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.model.multipleresults;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.model.rowset.core;version='[0.0.1,0.0.2)',\
+	org.eclipse.daanse.xmla.model.rowset.daanse;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.model.rowset.mining;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.model.rowset.multidimensional;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.model.rowset.relational;version='[0.0.1,0.0.2)',\
@@ -178,9 +186,9 @@
 	org.eclipse.daanse.xmla.server.auth.dummy;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.server.auth.roles;version='[0.0.1,0.0.2)',\
 	org.eclipse.daanse.xmla.server.whiteboard.servlet;version='[0.0.1,0.0.2)',\
-	org.eclipse.emf.common;version='[2.44.0,2.44.1)',\
-	org.eclipse.emf.ecore;version='[2.41.0,2.41.1)',\
-	org.eclipse.emf.ecore.xmi;version='[2.39.0,2.39.1)',\
+	org.eclipse.emf.common;version='[2.46.0,2.46.1)',\
+	org.eclipse.emf.ecore;version='[2.43.0,2.43.1)',\
+	org.eclipse.emf.ecore.xmi;version='[2.41.0,2.41.1)',\
 	org.eclipse.fennec.emf.osgi.component;version='[1.0.2,1.0.3)',\
 	org.glassfish.hk2.osgi-resource-locator;version='[2.4.0,2.4.1)',\
 	org.objectweb.asm;version='[9.9.0,9.9.1)',\
@@ -188,7 +196,6 @@
 	org.objectweb.asm.tree;version='[9.9.0,9.9.1)',\
 	org.objectweb.asm.tree.analysis;version='[9.9.0,9.9.1)',\
 	org.objectweb.asm.util;version='[9.9.0,9.9.1)',\
-	org.osgi.service.cm;version='[1.6.1,1.6.2)',\
 	org.osgi.service.component;version='[1.5.1,1.5.2)',\
 	org.osgi.service.log;version='[1.4.0,1.4.1)',\
 	org.osgi.service.servlet;version='[2.0.0,2.0.1)',\
@@ -197,5 +204,5 @@
 	org.osgi.util.promise;version='[1.3.0,1.3.1)',\
 	org.osgi.util.pushstream;version='[1.1.0,1.1.1)',\
 	org.owasp.encoder;version='[1.2.3,1.2.4)',\
-	org.postgresql.jdbc;version='[42.7.3,42.7.4)',\
+	org.postgresql.jdbc;version='[42.7.14,42.7.15)',\
 	stax2-api;version='[4.2.2,4.2.3)'
